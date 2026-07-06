@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Raditya Kertiyasa</h1>
-<h3 align="center">Principal Engineer - Backend</h3>
+<h3 align="center">Senior Backend Engineer and Engineering Manager</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kerti&label=Profile%20views&color=0e75b6&style=flat" alt="kerti" /> </p>
 
@@ -9,7 +9,7 @@
 
 - 🤝 Get to know me [https://radityakertiyasa.com](https://radityakertiyasa.com)
  
-- 🔭 I’m currently working on [balances](https://github.com/kerti/balances)
+- 🔭 I’m currently working on [balances](https://github.com/kerti/balances-v2)
 
 - 📫 Reach out to me **adit.kerti@gmail.com**
 

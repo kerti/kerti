@@ -9,7 +9,7 @@
 
 - 🤝 Get to know me [https://radityakertiyasa.com](https://radityakertiyasa.com)
  
-- 🔭 I’m currently working on [balances](https://github.com/kerti/balances-v2)
+- 🔭 I’m currently working on [balances](https://github.com/kerti/balances-v2) and [uruni](https://github.com/kerti/uruni)
 
 - 📫 Reach out to me **adit.kerti@gmail.com**
 

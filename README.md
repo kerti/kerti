@@ -8,11 +8,11 @@
 <!-- <p align="left"> <a href="https://twitter.com/asayitrek" target="blank"><img src="https://img.shields.io/twitter/follow/asayitrek?logo=twitter&style=for-the-badge" alt="asayitrek" /></a> </p> -->
 
 <p>
- I help companies improve their operational efficiency and scalability by leading a team that builds and delivers complex backend systems, and by growing the engineers who own them.
+I help companies improve their operational efficiency and scalability by leading a team that builds and delivers complex backend systems, and by growing the engineers who own them.
 </p>
 
 <p>
- I’m an Engineering Manager with 16 years in software: the last nearly 4 years leading a team of four backend engineers, on top of ~12.5 years as a backend engineer (primarily Golang). I specialize in distributed, microservice-based systems that scale logistics and fulfillment operations.
+I'm an Engineering Manager with 16 years in software: nearly 4 years leading a team of four backend engineers, on top of ~12.5 years as a backend engineer, the last five or so in Go. I specialize in distributed, microservice-based systems that scale logistics and fulfillment operations.
 </p>
 
 - 🤝 Get to know me [https://kerti.dev](https://kerti.dev)
